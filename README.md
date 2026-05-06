@@ -26,4 +26,21 @@ The system uses a structured prompt to extract:
 
 ## 🚀 How to Run Locally
 
-1. Clone the repository:
+1. Clone the repository
+2. Open the project
+3. Run the app:
+- Open `index.html` in your browser
+
+---
+
+## 🔑 API Setup (Important)
+
+This project uses **Claude Vision API**.
+
+👉 Replace the API request with your own API key:
+
+```js
+headers: {
+  "Content-Type": "application/json",
+  "x-api-key": "YOUR_API_KEY"
+}
